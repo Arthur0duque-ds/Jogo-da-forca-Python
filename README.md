@@ -1,8 +1,12 @@
-"# Jogo da Forca em Python
+# Jogo da Forca em Python
 
 Um jogo da forca desenvolvido em Python, com interface gráfica utilizando a biblioteca Tkinter.
 
 Este projeto foi criado para praticar lógica de programação, orientação a objetos e desenvolvimento de interfaces gráficas.
+
+## Demonstração
+
+Assista à demonstração do jogo no YouTube: https://youtu.be/JIRa3GSjHfg
 
 ## Funcionalidades
 
